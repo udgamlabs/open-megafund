@@ -1,8 +1,10 @@
 ![Open Megafund · Udgam Labs](./assets/banner.png)
 
-**UDGAM LABS** · Research code · A cancer megafund on open drug success rates
-
 # Open Megafund
+
+A cancer megafund simulator on open drug success rates. Research code, not investment advice.
+
+[Simulator on udgamlabs.com](https://udgamlabs.com/tools/megafund) · [Hugging Face dataset](https://huggingface.co/datasets/udgamlabs/open-cancer-drug-paths) · [Lab note](https://udgamlabs.com/blog/open-megafund)
 
 In 2012 Fernandez, Stein and Lo proposed a "cancer megafund": finance many cancer drug projects at once with bonds and
 equity, so that a few successes pay for many failures. Whether it works depends on two inputs: each phase's chance of
@@ -10,8 +12,6 @@ success, and how much failures cluster. This repository holds a Python port of t
 reproduces the paper's own result, and a script that rebuilds the success rates from public records
 ([Open Cancer Drug Paths](https://huggingface.co/datasets/udgamlabs/open-cancer-drug-paths)) and runs both funds on
 them. A research tool, not investment advice.
-
-[Lab note](https://udgamlabs.com/blog/open-megafund) · [Simulator in your browser](https://udgamlabs.com/tools/megafund) · [Dataset](https://huggingface.co/datasets/udgamlabs/open-cancer-drug-paths) · [udgamlabs.com](https://udgamlabs.com)
 
 ## Get started
 
@@ -97,4 +97,10 @@ If you use this, please cite Fernandez, Stein and Lo (2012), Nature Biotechnolog
 
 ---
 
-**About Udgam Labs.** Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Udgam (उद्गम) is Sanskrit for origin. [udgamlabs.com](https://udgamlabs.com)
+## About Udgam Labs
+
+Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Today we build free, open and useful AI models, and we publish them with honest numbers and a plain account of where each one falls short. Udgam (उद्गम) is Sanskrit for origin.
+
+[udgamlabs.com](https://udgamlabs.com)
+
+Udgam Labs · AI research from first principles
